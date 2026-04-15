@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_gray"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Gambar Event Besar di Atas -->
+        <ImageView
+            android:id="@+id/imgEventDetail"
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_campusevent_logo"
+            android:contentDescription="Event Image"
+            android:background="@color/primary_variant"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- Kontainer Informasi -->
+        <LinearLayout
+            android:id="@+id/infoContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/space_md"
+            app:layout_constraintTop_toBottomOf="@id/imgEventDetail">
+
+            <!-- Kategori (Sekarang tanpa background XML, hanya teks berwarna) -->
+            <TextView
+                android:id="@+id/tvKategori"
+                style="@style/Text.CaptionMuted"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Seminar"
+                android:textColor="@color/primary"
+                android:textStyle="bold"
+                android:textAllCaps="true" />
+
+            <!-- Judul Event -->
+            <TextView
+                android:id="@+id/tvEventNameDetail"
+                style="@style/Text.H1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xs"
+                android:text="Seminar AI Nasional"/>
+
+            <!-- Penyelenggara -->
+            <TextView
+                android:id="@+id/tvOrganizerDetail"
+                style="@style/Text.SubtitleBold"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xs"
+                android:textColor="@color/text_muted"
+                android:text="Himpunan Mahasiswa Informatika"/>
+
+            <!-- Garis Pemisah -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#DDDDDD"
+                android:layout_marginVertical="@dimen/space_md"/>
+
+            <!-- Waktu dan Lokasi -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="@dimen/space_sm">
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@android:drawable/ic_menu_my_calendar"
+                    app:tint="@color/primary"
+                    android:contentDescription="@null"/>
+                <TextView
+                    android:id="@+id/tvDateDetail"
+                    style="@style/Text.Body"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_sm"
+                    android:text="12 Oktober 2023"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@android:drawable/ic_menu_mylocation"
+                    app:tint="@color/primary"
+                    android:contentDescription="@null"/>
+                <TextView
+                    android:id="@+id/tvLocationDetail"
+                    style="@style/Text.Body"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_sm"
+                    android:text="Aula Utama Gedung A"/>
+            </LinearLayout>
+
+            <!-- Deskripsi -->
+            <TextView
+                style="@style/Text.SubtitleBold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_lg"
+                android:text="Tentang Event"/>
+
+            <TextView
+                android:id="@+id/tvDescriptionDetail"
+                style="@style/Text.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_sm"
+                android:lineSpacingExtra="4dp"
+                android:text="Deskripsi lengkap event di sini..."/>
+
+        </LinearLayout>
+
+        <!-- Tombol Daftar / Aksi -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnRegister"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/space_md"
+            android:text="Daftar Sekarang"
+            android:textAllCaps="false"
+            app:cornerRadius="@dimen/radius_md"
+            app:layout_constraintTop_toBottomOf="@id/infoContainer"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

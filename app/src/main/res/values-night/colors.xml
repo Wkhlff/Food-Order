@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Warna Utama Hijau -->
+    <color name="primary">#4CAF50</color>
+    <color name="primary_variant">#1B5E20</color>
+    <color name="secondary">#81C784</color>
+    <color name="background_gray">#121212</color> <!-- Latar Belakang Gelap -->
+    <color name="splash_bg">#121212</color>
+    <color name="text_primary">#E0E0E0</color>
+    <color name="text_muted">#B0B0B0</color>
+</resources>

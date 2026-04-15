@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">CampusEvent</string>
+    <string name="welcome_message">Selamat Datang di Campus Event!</string>
+    <string name="tagline">Temukan Kegiatan Kampus Seru!</string>
+
+    <!-- Halaman Utama -->
+    <string name="search_hint">Cari kegiatan…</string>
+    <string name="featured_events_label">Kegiatan Unggulan</string>
+    <string name="btn_see_all">Lihat Semua</string>
+    <string name="btn_check_event">Cek Event</string>
+    <string name="event_list_title">Event Kampus Yang Akan Berlangsung</string>
+
+    <!-- Halaman Daftar Event -->
+    <string name="title_event_list">Daftar Semua Event</string>
+
+    <!-- Halaman Detail -->
+    <string name="detail_event_title">Detail Event</string>
+    <string name="label_about_event">Tentang Event</string>
+    <string name="btn_register_now">Daftar Sekarang</string>
+    <string name="msg_register_success">Berhasil mendaftar di: %1$s</string>
+    <string name="error_event_not_found">Data event tidak ditemukan</string>
+
+    <!-- Placeholders / Default (Opsional jika data kosong) -->
+    <string name="placeholder_event_name">Nama Event</string>
+    <string name="placeholder_organizer">Penyelenggara</string>
+    <string name="placeholder_date">12 Oktober 2023</string>
+    <string name="placeholder_location">Lokasi Kegiatan</string>
+    <string name="default_category">Seminar</string>
+</resources>

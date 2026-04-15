@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.textfield.TextInputLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/searchLayout"
+    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="@string/search_hint"
+    android:layout_marginBottom="@dimen/space_xl"
+    app:startIconDrawable="@android:drawable/ic_menu_search"
+    app:boxCornerRadiusTopStart="@dimen/radius_md"
+    app:boxCornerRadiusTopEnd="@dimen/radius_md"
+    app:boxCornerRadiusBottomStart="@dimen/radius_md"
+    app:boxCornerRadiusBottomEnd="@dimen/radius_md">
+
+    <com.google.android.material.textfield.TextInputEditText
+        android:id="@+id/etSearch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="text" />
+</com.google.android.material.textfield.TextInputLayout>
